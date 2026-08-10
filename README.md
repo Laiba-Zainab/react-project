@@ -1,70 +1,27 @@
-# Getting Started with Create React App
+# AI Assistance and Manual Improvements
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Prompt Used
 
-## Available Scripts
+I gave a simple prompt to AI to create a React To-Do List application and then reviewed the generated code.
 
-In the project directory, you can run:
+## Manual Improvements
 
-### `npm start`
+After reviewing the AI-generated code, I made several changes myself.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 1. Input Validation
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+I added `.trim()` to prevent users from adding a task that contains only spaces.
 
-### `npm test`
+### 2. Design Improvement
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+I changed the application design to a dark blue background with white text.
 
-### `npm run build`
+## How AI Assisted Me
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+I used AI as a development assistant while building my React To-Do List application. AI helped me understand how to structure the application, use React components, manage tasks with `useState`, and implement features such as adding, completing, and deleting tasks.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+I also used AI to help troubleshoot coding issues and improve the user interface. After receiving suggestions from AI, I reviewed and tested the code myself to make sure it worked correctly.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+I made manual changes to the AI-generated code, including adding input validation with `.trim()`, changing the design to a dark blue background with white text, and improving the appearance of completed tasks by adding a line-through style.
 
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Overall, AI helped me during planning, coding, debugging, and improvement, while I remained responsible for reviewing, testing, and modifying the final application.
